@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+asistencia/assets/downloads/linux/*.AppImage
+asistencia/assets/downloads/linux/*.deb
+asistencia/assets/downloads/linux/*.rpm
+asistencia/assets/downloads/macos/*.pkg
+asistencia/assets/downloads/windows/*.exe
+asistencia/assets/downloads/windows/*.msi
